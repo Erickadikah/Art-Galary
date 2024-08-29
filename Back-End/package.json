@@ -5,8 +5,8 @@
   "main": "app.js",
   "type": "module",
   "scripts": {
-    "start": "node app.js",
-    "dev":"nodemon app.js"
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon app.js"
   },
   "author": "",
   "license": "ISC",
